@@ -1,0 +1,11 @@
+Commands to Run Step by Step:
+1) Navigate to the directory where your files are located:
+cd ".\assignment_6\"
+2) Generate the C code from the Lex file:
+flex while_syntax.l
+3) Generate the C code from the YACC/Bison file:
+bison -d while_syntax.y
+4) Compile the generated files into an executable:
+gcc -o while_syntax while_syntax.tab.c lex.yy.c
+5) Run the compiled program with your test file:
+.\while_syntax test_while.c
